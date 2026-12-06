@@ -9,7 +9,7 @@
 
 | Name | Role |
 | --- | --- |
-| Hồ Trần Châu Thảo | Project Leader & UI/UX Designer|
+| Hồ Trần Châu Thảo | Project Leader & UI/UX Designer & AI Researcher|
 | Võ Nguyễn Trọng Phú | Technical Lead & Primary ML Engineer |
 | Phạm Minh Long | AI Researcher & Co-Programmer|
 
