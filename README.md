@@ -46,10 +46,10 @@
 
 | Layer | Technology |
 | --- | --- |
-| **Frontend** | HTML5, CSS3, JavaScript (Vanilla) |
+| **Frontend** | HTML5, CSS3,|
 | **Map** | Leaflet.js 1.9.4 |
 | **Backend** | Python 3.9+, FastAPI |
-| **AI Model** | YOLO26n (via Ultralytics) |
+| **AI Model** | YOLO26n (via Ultralytics), Yolov8n |
 | **Image Processing** | Pillow (PIL) |
 | **Server** | Uvicorn (ASGI) |
 | **Data Storage** | JSON flat-file (`db.json`) |
@@ -96,7 +96,7 @@ $$\text{Risk Score} = \text{Total pothole points}$$
 └────────────────────┬────────────────────────────┘
                      │
 ┌────────────────────▼────────────────────────────┐
-│              YOLOv8n Model (best.pt)             │
+│           YOLOv8n, YOLO26n Model (best.pt)       │
 │  • Trained on 665 road images                    │
 │  • Classifies severity: Minor / Moderate / Severe│
 │  • Returns bounding boxes + confidence scores    │
